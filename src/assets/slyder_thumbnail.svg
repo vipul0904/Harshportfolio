@@ -1,0 +1,39 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a0a18"/>
+      <stop offset="50%" stop-color="#1a050d"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="30" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bgGradient)"/>
+  
+  <!-- Content Container -->
+  <g transform="translate(540, 600)">
+    
+    <!-- Logo Badge -->
+    <rect x="-250" y="-300" width="500" height="180" rx="40" fill="#1a050d" stroke="#ff3366" stroke-width="2"/>
+    <text x="0" y="-190" font-family="Arial, sans-serif" font-weight="bold" font-size="100" fill="#e6e6e6" text-anchor="middle">Slyder.</text>
+    
+    <!-- Tagline -->
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="48" fill="#cccccc" text-anchor="middle">Progress your relationship.</text>
+    <text x="0" y="70" font-family="Arial, sans-serif" font-weight="bold" font-size="56" fill="#ffffff" text-anchor="middle">From stranger to</text>
+    <text x="0" y="140" font-family="Arial, sans-serif" font-weight="bold" font-size="56" fill="#ffffff" text-anchor="middle">something real.</text>
+    
+    <!-- Button -->
+    <g transform="translate(0, 300)">
+      <rect x="-280" y="-60" width="560" height="120" rx="60" fill="#ff3366" filter="url(#glow)"/>
+      <text x="0" y="20" font-family="Arial, sans-serif" font-weight="bold" font-size="48" fill="#ffffff" text-anchor="middle">Download Now</text>
+    </g>
+    
+  </g>
+  
+  <!-- Decorative Pink Glow at bottom -->
+  <circle cx="540" cy="1800" r="400" fill="#ff3366" opacity="0.2" filter="url(#glow)"/>
+</svg>
