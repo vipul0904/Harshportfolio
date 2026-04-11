@@ -1,9 +1,9 @@
 import { NavItem, Skill, Project, Experience } from './types';
 import aksThumbnail from './src/assets/aks_thumbnail.svg';
-import reelThumbnail from './src/assets/reel_thumbnail.jpg';
 import truthLifeThumbnail from './src/assets/truth_life_thumbnail.jpg';
 import themeRevealThumbnail from './src/assets/theme_reveal_thumbnail.jpg';
 import reelInIgnusThumbnail from './src/assets/reel_in_ignus_thumbnail.jpg';
+import kukuTvAdThumbnail from './src/assets/instagram_reel.png';
 
 export const NAV_ITEMS: NavItem[] = [
   { label: 'Home', href: '#home' },
@@ -46,10 +46,10 @@ export const LONG_FORM_VIDEOS = [
 ];
 
 export const SHORT_FILMS = [
-  { title: 'Slyder app outro', image: reelThumbnail, link: 'https://drive.google.com/file/d/1kwm1Wrddd18wnyLK8UNAHv906Z4T2dYE/view?usp=sharing' },
   { title: 'Truth Life - Motion graphics Video', image: truthLifeThumbnail, link: 'https://drive.google.com/file/d/1yTKdUQmREivr_1TIT3Jfelbx5gtX0ybh/view?usp=sharing' },
   { title: 'Theme Reveal Ignus', image: themeRevealThumbnail, link: 'https://drive.google.com/file/d/1J0kQrxPmGEOiZuqChDKe_FR0Kg12uqFb/view?usp=sharing' },
-  { title: 'Reel in Ignus', image: reelInIgnusThumbnail, link: 'https://drive.google.com/file/d/1KbnmdlDdDEvsaUKKxwBNTD-SQ3AkcFqC/view?usp=sharing' }
+  { title: 'Reel in Ignus', image: reelInIgnusThumbnail, link: 'https://drive.google.com/file/d/1KbnmdlDdDEvsaUKKxwBNTD-SQ3AkcFqC/view?usp=sharing' },
+  { title: 'kuku tv ad', image: kukuTvAdThumbnail, link: 'https://www.instagram.com/reel/DVWz2l8k2t7/?igsh=ZDg3MGgzbzBoY2xs' }
 ];
 
 export const SPONSORED_CAMPAIGNS = [];
